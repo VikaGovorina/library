@@ -1,0 +1,147 @@
+#new-book {
+    border-radius: 50%;
+    color: aliceblue;
+    background-color: rgb(133, 53, 159);
+    box-shadow: 0 5px 20px rgb(133, 43, 163);
+    border: none;
+    font-size: xx-large;
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    bottom: 100px;
+    right: 100px;
+}
+
+#new-book:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(175, 74, 172, 0.3);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: rgb(214, 84, 188);
+    margin-left: 100px;
+}
+
+#logo-img {
+    height: 50px;
+    fill: rgb(214, 84, 188);
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(207, 132, 204, 0.795);
+    border-radius: 15px;
+    border: none;
+    padding: 20px;
+    flex: 1;
+    box-shadow: 0 5px 20px rgb(210, 104, 207);
+}
+
+.delete-book {
+    border: none;
+    margin-left: auto;
+    background-color: transparent;
+    color: rgb(190, 2, 2);
+    font-size: 40px;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    box-sizing: border-box;
+}
+
+.delete-book:hover {
+    background-color: rgba(207, 132, 204, 0.795);
+}
+
+.form-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.check-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+#new-book-dialog {
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 5px 20px rgba(92, 90, 90, 0.821);
+}
+
+#new-book-dialog::backdrop {
+    background-color: rgba(126, 61, 109, 0.5);
+}
+
+#new-book-dialog > form {
+    display: flex;
+    flex-direction: column;
+}
+
+#new-book-dialog > form > * {
+    padding: 10px;
+}
+
+.form-item input[type="text"] {
+    box-sizing: border-box;
+    border: 1px solid rgb(189, 179, 179);
+    border-radius: 10px;
+    height: 25px;
+    padding: 15px;
+}
+
+.form-item input[type="text"]:focus, .form-item input[type="text"]:hover {
+    border: 1px solid rgb(223, 83, 165);
+    outline: none;
+}
+
+.form-btns {
+    display: flex;
+    gap: 15px;
+}
+
+.submit-btn, .cancel-btn {
+    border-radius: 7px;
+    border: none;
+    padding: 10px 15px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.submit-btn {
+    background-color: #d654bc;
+    color: white;
+    flex: 2;
+}
+
+.cancel-btn {
+    border: 1px solid rgb(168, 161, 161);
+    flex: 1;
+}
+.cancel-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(175, 74, 172, 0.3);
+}
+
+.toggle-read {
+    border-radius: 7px;
+    border: none;
+    padding: 10px 15px;
+    box-sizing: border-box;
+    cursor: pointer;
+    margin-top: auto;
+    margin-left: 35px;
+    margin-right: 35px;
+}
